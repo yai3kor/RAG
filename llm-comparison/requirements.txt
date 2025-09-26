@@ -1,0 +1,30 @@
+# Core LLM and ML Libraries
+
+#transformers==4.39.3   # <-- LOCK THIS VERSION
+#accelerate==0.28.0     # <-- LOCK THIS VERSION
+#trl==0.8.6 
+
+transformers>=4.40.0
+accelerate>=0.29.0
+bitsandbytes>=0.43.2
+peft==0.10.0
+datasets==2.19.1
+torch==2.5.1 
+trl==0.8.6        
+
+# RAG and Vector Store
+openai>=1.25.0 
+faiss-gpu==1.7.2
+langchain==0.2.1
+langchain-openai==0.1.7
+sentence-transformers==2.7.0
+
+# Evaluation Metrics
+rouge_score==0.1.2
+nltk==3.8.1
+scikit-learn==1.4.2
+
+# Utilities
+pandas==2.2.2
+python-dotenv==1.0.1
+tqdm==4.66.4

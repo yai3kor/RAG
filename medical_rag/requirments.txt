@@ -1,0 +1,3 @@
+pip install -q transformers datasets sentence-transformers faiss-cpu
+pip install -q accelerate bitsandbytes peft trl
+pip install numpy==1.26.4

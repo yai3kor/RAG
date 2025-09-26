@@ -1,0 +1,30 @@
+[
+  {
+    "question": "What are the names of the three concentric walls, from outermost to innermost?",
+    "reference_answer": "The walls are named Wall Maria (the outermost), Wall Rose (the middle), and Wall Sina (the innermost)."
+  },
+  {
+    "question": "Who are Eren Yeager's two childhood friends?",
+    "reference_answer": "His friends are his adoptive sister, Mikasa Ackerman, and his best friend, Armin Arlert."
+  },
+  {
+    "question": "What is the only known weak spot on a Titan?",
+    "reference_answer": "Their only known weakness is a specific spot on the nape of their neck."
+  },
+  {
+    "question": "Which branch of the military is responsible for exploring outside the walls?",
+    "reference_answer": "The Survey Corps is responsible for venturing beyond the walls to explore and uncover the truth about the Titans."
+  },
+  {
+    "question": "What is a 'Titan Shifter'?",
+    "reference_answer": "A Titan Shifter is a human who can transform into a specific, powerful Titan while retaining their intelligence and control."
+  },
+  {
+    "question": "Who are the two key leaders of the Survey Corps mentioned in the text?",
+    "reference_answer": "The leaders mentioned are Commander Erwin Smith and Captain Levi Ackerman."
+  },
+  {
+    "question": "What is the name of the equipment soldiers use to fight Titans effectively?",
+    "reference_answer": "They use Omni-Directional Mobility (ODM) gear, which allows them to move in three dimensions."
+  }
+]

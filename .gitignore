@@ -1,0 +1,15 @@
+# Ignore large PyTorch and model files by extension
+*.pt
+*.safetensors
+
+# Ignore large index files by extension
+*.faiss
+*.index
+
+# Ignore large datasets
+*.csv
+
+# You can also ignore entire directories
+llm-comparison/results/
+training-results/
+llm-comparison-squad/training-results/

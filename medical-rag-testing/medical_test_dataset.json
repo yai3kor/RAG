@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the function of CRISPR-Cas9?",
+    "reference_answer": "CRISPR-Cas9 is a genome-editing tool that allows scientists to make precise changes to the DNA of organisms. It consists of the Cas9 enzyme, which acts as molecular scissors to cut DNA, and a guide RNA that directs the enzyme to a specific location in the genome."
+  },
+  {
+    "question": "What are the main challenges in developing an effective cancer vaccine?",
+    "reference_answer": "The main challenges include tumor heterogeneity, where cancer cells vary within a single tumor, and the ability of tumors to suppress the immune system. Overcoming these obstacles is key to creating a broadly effective cancer vaccine."
+  },
+  {
+    "question": "What is the role of mitochondria in cellular metabolism?",
+    "reference_answer": "Mitochondria are known as the powerhouse of the cell because they are responsible for generating most of the cell's supply of adenosine triphosphate (ATP), which is used as a source of chemical energy."
+  },
+  {
+    "question": "How do randomized controlled trials (RCTs) work?",
+    "reference_answer": "In a randomized controlled trial, participants are randomly assigned to one of two or more groups: one receiving the experimental treatment and another (the control group) receiving a placebo or standard treatment. This design minimizes bias when testing a new intervention."
+  },
+  {
+    "question": "What is the mechanism of action for metformin in treating type 2 diabetes?",
+    "reference_answer": "Metformin primarily works by decreasing the amount of glucose produced by the liver (hepatic gluconeogenesis) and increasing insulin sensitivity in peripheral tissues, which allows cells to better absorb glucose from the blood."
+  }
+]

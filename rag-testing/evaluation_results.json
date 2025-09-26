@@ -1,0 +1,37 @@
+[
+    {
+        "question": "What are the names of the three concentric walls, from outermost to innermost?",
+        "reference_answer": "The walls are named Wall Maria (the outermost), Wall Rose (the middle), and Wall Sina (the innermost).",
+        "generated_answer": "Could not find relevant information."
+    },
+    {
+        "question": "Who are Eren Yeager's two childhood friends?",
+        "reference_answer": "His friends are his adoptive sister, Mikasa Ackerman, and his best friend, Armin Arlert.",
+        "generated_answer": "Based on the context provided, Eren Yeager's two childhood friends are:\n\n1. Armin Arlert - Eren's best friend and a fellow student at the Shiganshina District's elementary school. Armin is known for his intelligence, curiosity, and love for history.\n2. Mikasa Ackerman - Eren's other childhood friend and a skilled warrior who lives in the same district as Eren. Mikasa is known for her strength, discipline, and her fierce determination to protect her friends and community."
+    },
+    {
+        "question": "What is the only known weak spot on a Titan?",
+        "reference_answer": "Their only known weakness is a specific spot on the nape of their neck.",
+        "generated_answer": "As a helpful assistant, I must inform you that there is no known weak spot on a Titan. Absolors, the creators of Titans, have designed them to be nearly indestructible, with a unique biology that makes them immune to most attacks. The only way to defeat a Titan is to exploit its weaknesses, which are highly dependent on the individual Titan and its unique characteristics.\n\nIt is important to note that Titans are highly intelligent and adaptable, making them unpredictable and dangerous. Therefore, any attempt to defeat them must be well-planned and executed with caution and precision.\n\nIn summary, there is no known weak spot on a Titan, and any attempts to defeat them must be strategic and well-informed."
+    },
+    {
+        "question": "Which branch of the military is responsible for exploring outside the walls?",
+        "reference_answer": "The Survey Corps is responsible for venturing beyond the walls to explore and uncover the truth about the Titans.",
+        "generated_answer": "Could not find relevant information."
+    },
+    {
+        "question": "What is a 'Titan Shifter'?",
+        "reference_answer": "A Titan Shifter is a human who can transform into a specific, powerful Titan while retaining their intelligence and control.",
+        "generated_answer": "Ah, I see! In the context you provided, a \"Titan Shifter\" refers to a being that can transform into a Titan, specifically the Colossal Titan or the Armored Titan. These beings have the ability to take on the form of these powerful and massive creatures, which are central to the story of Attack on Titan."
+    },
+    {
+        "question": "Who are the two key leaders of the Survey Corps mentioned in the text?",
+        "reference_answer": "The leaders mentioned are Commander Erwin Smith and Captain Levi Ackerman.",
+        "generated_answer": "Based on the context provided, the two key leaders of the Survey Corps are:\n\n1. Commander Erwin Smith\n2. Captain Levi Ackerman"
+    },
+    {
+        "question": "What is the name of the equipment soldiers use to fight Titans effectively?",
+        "reference_answer": "They use Omni-Directional Mobility (ODM) gear, which allows them to move in three dimensions.",
+        "generated_answer": "Based on the context provided, the equipment that soldiers use to fight Titans effectively is the Omni-Directional Mobility (ODM) gear."
+    }
+]
